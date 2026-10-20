@@ -1193,19 +1193,9 @@ export const products: Product[] = [
         backSrc: "/shirts/the-candy-man-must--burgundy-back.png"
       },
       {
-        name: "Dark Grey",
-        frontSrc: "/shirts/the-candy-man-must--dark-grey-front.png",
-        backSrc: "/shirts/the-candy-man-must--dark-grey-back.png"
-      },
-      {
         name: "Navy",
         frontSrc: "/shirts/the-candy-man-must--navy-front.png",
         backSrc: "/shirts/the-candy-man-must--navy-back.png"
-      },
-      {
-        name: "Pink",
-        frontSrc: "/shirts/the-candy-man-must--pink-front.png",
-        backSrc: "/shirts/the-candy-man-must--pink-back.png"
       },
       {
         name: "Purple",
